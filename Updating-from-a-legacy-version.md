@@ -1,4 +1,3 @@
-# Updating from a legacy version
 In *ClickVillagers* version **1.1** for Spigot/Paper, the plugin has been completely rewritten from scratch. This comes with various performance improvements, especially regarding saving picked up villagers. The way villager hoppers are handled is also different from the legacy versions.
 
 ***
